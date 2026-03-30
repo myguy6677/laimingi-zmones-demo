@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laimingi Žmonės — Italų Restoranas Kaune</title>
+  <meta name="description" content="Laimingi Žmonės — italų restoranas Laisvės alėjoje, Kaune. Autentiškos itališkos picos, pagrindiniai patiekalai ir šilta atmosfera.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Laimingi Žmonės</a>
+      <button class="nav-toggle" aria-label="Meniu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">Apie mus</a></li>
+        <li><a href="#menu">Meniu</a></li>
+        <li><a href="#hours">Darbo laikas</a></li>
+        <li><a href="#contact">Kontaktai</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Italų restoranas Kaune</p>
+      <h1 class="hero-title">Laimingi<br>Žmonės</h1>
+      <p class="hero-subtitle">Itališka gyvenimo džiaugsmo, šilumos ir meilės maistui dvasia — Laisvės alėjoje.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Meniu</a>
+        <a href="#contact" class="btn btn-outline">Rezervuoti</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Slinkite žemyn</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <div class="about-image-placeholder">
+            <span>Restorano nuotrauka</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-tag">Apie mus</p>
+          <h2 class="section-title">Kur skonis sutinka laimę</h2>
+          <p>Čia — ne tik pica. Čia — skonis, atmosfera ir gera nuotaika. „Laimingi Žmonės" — tai vieta Laisvės alėjoje, kur itališka šiluma, nuoširdus bendravimas ir meilė maistui kuria laimės pojūtį.</p>
+          <p>Kviečiame atrasti autentišką itališką virtuvę — nuo klasikinių picų, keptų krosnyje, iki rafinuotų pagrindinių patiekalų su šviežiausiomis žaliavomis.</p>
+          <div class="about-features">
+            <div class="feature">
+              <span class="feature-number">20+</span>
+              <span class="feature-label">Picų pasirinkimas</span>
+            </div>
+            <div class="feature">
+              <span class="feature-number">7</span>
+              <span class="feature-label">Dienos per savaitę</span>
+            </div>
+            <div class="feature">
+              <span class="feature-number">Wolt</span>
+              <span class="feature-label">Pristatymas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <p class="section-tag center">Meniu</p>
+      <h2 class="section-title center">Mūsų patiekalai</h2>
+
+      <!-- Menu Filter -->
+      <div class="menu-filters">
+        <button class="filter-btn active" data-filter="all">Visi</button>
+        <button class="filter-btn" data-filter="pizza">Picos</button>
+        <button class="filter-btn" data-filter="main">Pagrindiniai</button>
+        <button class="filter-btn" data-filter="other">Kiti</button>
+      </div>
+
+      <!-- Pizzas -->
+      <div class="menu-category" data-category="pizza">
+        <h3 class="menu-category-title">Klasikinės picos</h3>
+        <div class="menu-grid">
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Margherita</h4>
+              <span class="menu-price">10,00 €</span>
+            </div>
+            <p>Pomidorų padažas, mozzarella, alyvuogių aliejus, šviežias bazilikas</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Funghi</h4>
+              <span class="menu-price">12,00 €</span>
+            </div>
+            <p>Krosnyje kepti grybai, alyvuogių aliejus, bazilikas, pomidorų padažas, mozzarella</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Cotto</h4>
+              <span class="menu-price">12,00 €</span>
+            </div>
+            <p>Itališkas virtas kumpis Prosciutto Cotto, prieskoninės žolelės, mozzarella</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Pollo</h4>
+              <span class="menu-price">13,00 €</span>
+            </div>
+            <p>Vištos krūtinėlė, krosnyje kepti grybai, alyvuogių aliejus, prieskoninės žolelės</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Cotto e funghi</h4>
+              <span class="menu-price">13,00 €</span>
+            </div>
+            <p>Prosciutto Cotto, alyvuogės, krosnyje kepti grybai, šalavijas</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Cotto piccante</h4>
+              <span class="menu-price">13,00 €</span>
+            </div>
+            <p>Prosciutto Cotto, jalapeno, čili pipirai, raudonieji svogūnai, aštrus padažas</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Vegano</h4>
+              <span class="menu-price">14,00 €</span>
+            </div>
+            <p>Grybai, cukinija, karamelizuoti svogūnai, paprikos, gražgarstės, balzamiko padažas</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Vegetariano</h4>
+              <span class="menu-price">14,00 €</span>
+            </div>
+            <p>Ricotta, mozzarella, vyšniniai pomidoriukai, šparagai, alyvuogės, svogūnai</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Formaggi</h4>
+              <span class="menu-price">14,00 €</span>
+            </div>
+            <p>Keturių sūrių: ricotta, mozzarella, gorgonzola, Grana Padano, graikiniai riešutai</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Parma</h4>
+              <span class="menu-price">14,00 €</span>
+            </div>
+            <p>Mozzarella, vytintas Parma kumpis, figos, gražgarstės, balzamiko padažas</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Pollo piccante</h4>
+              <span class="menu-price">14,00 €</span>
+            </div>
+            <p>Vištos krūtinėlė, jalapeno, aštrus padažas, vyšninės paprikos</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Nduja</h4>
+              <span class="menu-price">14,00 €</span>
+            </div>
+            <p>Mozzarella, ožkos sūris su medumi, Kalabrijos dešra 'Nduja, pomidoriukai, cukinija</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Chorizo</h4>
+              <span class="menu-price">14,00 €</span>
+            </div>
+            <p>Aštri chorizo dešra, alyvuogių aliejus, bazilikas, pomidorų padažas, mozzarella</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Salami Milano</h4>
+              <span class="menu-price">14,00 €</span>
+            </div>
+            <p>Milano salami, alyvuogės, alyvuogių aliejus, bazilikas, mozzarella</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Capricciosa</h4>
+              <span class="menu-price">14,00 €</span>
+            </div>
+            <p>Prosciutto Cotto, artišokai, krosnyje kepti grybai, mozzarella</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Pollo di pesco</h4>
+              <span class="menu-price">14,00 €</span>
+            </div>
+            <p>Mozzarella, vištos krūtinėlė, persikai, mango ir jalapeno padažas</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Porco BBQ</h4>
+              <span class="menu-price">14,00 €</span>
+            </div>
+            <p>Lėtai kepta kiauliena, šoninė, svogūnai, mini paprika, BBQ padažas</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Toro e salami</h4>
+              <span class="menu-price">15,00 €</span>
+            </div>
+            <p>Malta jautiena, saliamis, jalapeno, kreminis sūris, mozzarella</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Asparago</h4>
+              <span class="menu-price">15,00 €</span>
+            </div>
+            <p>Ricotta, mozzarella, Prosciutto Cotto, šparagai, čiobrelis</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Duck prosciutto</h4>
+              <span class="menu-price">16,00 €</span>
+            </div>
+            <p>Mozzarella, rūkyta anties krūtinėlė, figos, karamelizuoti svogūnai</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Burrata e Parma</h4>
+              <span class="menu-price">16,00 €</span>
+            </div>
+            <p>Šviežias burrata, vytintas Parma kumpis, gražgarstės, balzamiko padažas</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Main Dishes -->
+      <div class="menu-category" data-category="main">
+        <h3 class="menu-category-title">Pagrindiniai patiekalai</h3>
+        <div class="menu-grid">
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Vištienos šnicelis</h4>
+              <span class="menu-price">13,00 €</span>
+            </div>
+            <p>Su šviežiomis daržovių salotomis ir gruzdintomis bulvytėmis</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Kiaulienos kepsnys</h4>
+              <span class="menu-price">15,00 €</span>
+            </div>
+            <p>Su baravykų ir brendžio padažu, daržovių salotomis ir gruzdintomis bulvytėmis</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Dorada</h4>
+              <span class="menu-price">17,00 €</span>
+            </div>
+            <p>Su šalavijų sviestu, pankolio salotomis ir keptomis mini bulvėmis</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Jautienos uodega</h4>
+              <span class="menu-price">21,00 €</span>
+            </div>
+            <p>Vyne troškinta, su šalavijų padažu, krosnyje keptomis daržovėmis ir mini bulvėmis</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Veršienos kepsnys</h4>
+              <span class="menu-price">23,00 €</span>
+            </div>
+            <p>Su grybų padažu, trumų pasta ir keptomis bulvėmis</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Other -->
+      <div class="menu-category" data-category="other">
+        <h3 class="menu-category-title">Salotos ir sriubos</h3>
+        <div class="menu-grid">
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Pescare</h4>
+              <span class="menu-price">11,00 €</span>
+            </div>
+            <p>Itališka žuvienė</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Caprese con burrata</h4>
+              <span class="menu-price">17,00 €</span>
+            </div>
+            <p>Kaprio salotos su Burrata</p>
+          </div>
+
+        </div>
+
+        <h3 class="menu-category-title" style="margin-top: 3rem;">Gaivieji gėrimai</h3>
+        <div class="menu-grid">
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Pepsi Cola / 7 Up / Mirinda</h4>
+              <span class="menu-price">4,00 €</span>
+            </div>
+            <p>Gazuoti gėrimai, 0.25 l</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Gira</h4>
+              <span class="menu-price">5,00 €</span>
+            </div>
+            <p>Natūralios fermentacijos duonos gėrimas, 0.5 l</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <h4>Sultys</h4>
+              <span class="menu-price">5,00 €</span>
+            </div>
+            <p>Šviežių vaisių ar uogų sultys, 0.25 l</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Hours & Location -->
+  <section class="hours" id="hours">
+    <div class="container">
+      <div class="hours-grid">
+        <div class="hours-info">
+          <p class="section-tag">Darbo laikas</p>
+          <h2 class="section-title">Laukiame jūsų</h2>
+          <div class="hours-list">
+            <div class="hours-row">
+              <span>Pirmadienis — Ketvirtadienis</span>
+              <span>11:00 — 22:00</span>
+            </div>
+            <div class="hours-row">
+              <span>Penktadienis — Šeštadienis</span>
+              <span>11:00 — 23:00</span>
+            </div>
+            <div class="hours-row">
+              <span>Sekmadienis</span>
+              <span>11:00 — 22:00</span>
+            </div>
+          </div>
+          <div class="delivery-badges">
+            <div class="badge">Wolt pristatymas</div>
+            <div class="badge">Bolt Food</div>
+          </div>
+        </div>
+        <div class="hours-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2294.5!2d23.9125!3d54.8975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTTCsDUzJzUxLjAiTiAyM8KwNTQnNDUuMCJF!5e0!3m2!1slt!2slt!4v1"
+            width="100%"
+            height="100%"
+            style="border:0; border-radius: 12px;"
+            allowfullscreen=""
+            loading="lazy"
+            title="Laimingi Žmonės vieta žemėlapyje">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <p class="section-tag center">Kontaktai</p>
+        <h2 class="section-title center">Susisiekite su mumis</h2>
+        <div class="contact-grid">
+          <a href="tel:+37067770072" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <span class="contact-label">Telefonas</span>
+            <span class="contact-value">+370 677 70072</span>
+          </a>
+          <a href="https://www.instagram.com/laimingi_zmones_kaunas/" target="_blank" rel="noopener" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </div>
+            <span class="contact-label">Instagram</span>
+            <span class="contact-value">@laimingi_zmones_kaunas</span>
+          </a>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <span class="contact-label">Adresas</span>
+            <span class="contact-value">Laisvės al. 90, Kaunas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">Laimingi Žmonės</span>
+        <span class="footer-copy">&copy; 2026 Laimingi Žmonės. Visos teisės saugomos.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
